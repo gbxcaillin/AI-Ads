@@ -1,0 +1,70 @@
+{
+  "name": "pearl-whole-family",
+  "brand": "pearl",
+  "aspects": [
+    "16x9",
+    "9x16",
+    "4x5"
+  ],
+  "eyebrow": "Every stage",
+  "headline": "Who is Pearl *for*?",
+  "super": {
+    "name": "Andrew Ludekens",
+    "role": "Founder, Pearl",
+    "at": 2.0,
+    "dur": 3.4
+  },
+  "captions": true,
+  "fix": [
+    [
+      "advisors",
+      "advisers"
+    ],
+    [
+      "advisor",
+      "adviser"
+    ],
+    [
+      "recognized",
+      "recognised"
+    ],
+    [
+      "MDA",
+      "MDA"
+    ]
+  ],
+  "segments": [
+    {
+      "kind": "qcard",
+      "dur": 1.6,
+      "eyebrow": "Every stage",
+      "question": "Who is Pearl *for*?"
+    },
+    {
+      "kind": "clip",
+      "src": "andrew-family",
+      "parts": [
+        [
+          1.0,
+          7.75,
+          "wide"
+        ],
+        [
+          8.6,
+          14.7,
+          "punch"
+        ],
+        [
+          15.62,
+          28.5,
+          "wide"
+        ]
+      ]
+    },
+    {
+      "kind": "endcard",
+      "dur": 2.4
+    }
+  ],
+  "title": "Who is Pearl *for*?"
+}

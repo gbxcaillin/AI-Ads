@@ -1,0 +1,103 @@
+{
+  "name": "pearl-for-advisers",
+  "brand": "pearl",
+  "aspects": [
+    "16x9",
+    "4x5",
+    "9x16"
+  ],
+  "eyebrow": "For advisers",
+  "headline": "Built for *advisers*",
+  "super": {
+    "name": "Andrew Ludekens",
+    "role": "Founder, Pearl",
+    "at": 2.0,
+    "dur": 3.4
+  },
+  "captions": true,
+  "fix": [
+    [
+      "advisors",
+      "advisers"
+    ],
+    [
+      "advisor",
+      "adviser"
+    ],
+    [
+      "recognized",
+      "recognised"
+    ],
+    [
+      "MDA",
+      "MDA"
+    ]
+  ],
+  "segments": [
+    {
+      "kind": "qcard",
+      "dur": 1.6,
+      "eyebrow": "For advisers",
+      "question": "What do advisers *need*?"
+    },
+    {
+      "kind": "clip",
+      "src": "andrew-advisers",
+      "parts": [
+        [
+          0.9,
+          8.2,
+          "wide"
+        ],
+        [
+          9.0,
+          15.6,
+          "punch"
+        ],
+        [
+          27.3,
+          33.85,
+          "wide"
+        ]
+      ]
+    },
+    {
+      "kind": "qcard",
+      "dur": 1.6,
+      "eyebrow": "For advisers",
+      "question": "What has Pearl *built*?"
+    },
+    {
+      "kind": "clip",
+      "src": "andrew-engine",
+      "parts": [
+        [
+          22.9,
+          25.35,
+          "punch"
+        ],
+        [
+          25.7,
+          29.0,
+          "wide"
+        ]
+      ]
+    },
+    {
+      "kind": "clip",
+      "src": "andrew-sophisticated",
+      "parts": [
+        [
+          8.2,
+          11.35,
+          "punch"
+        ]
+      ]
+    },
+    {
+      "kind": "endcard",
+      "dur": 2.4
+    }
+  ],
+  "title": "Built for *advisers*"
+}

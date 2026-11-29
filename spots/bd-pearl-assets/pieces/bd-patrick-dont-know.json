@@ -1,0 +1,83 @@
+{
+  "name": "bd-patrick-dont-know",
+  "brand": "brightday",
+  "hold": "Release only once Patrick is a qualified Financial Adviser",
+  "aspects": [
+    "9x16",
+    "4x5",
+    "16x9"
+  ],
+  "eyebrow": "Brightday",
+  "headline": "You don't know what you *don't know*",
+  "title": "You don't know what you *don't know*",
+  "super": {
+    "name": "Patrick Gray",
+    "role": "Financial Adviser, Brightday",
+    "at": 0.4,
+    "dur": 3.4
+  },
+  "captions": true,
+  "fix": [
+    [
+      "Bright Day",
+      "Brightday"
+    ],
+    [
+      "hex debt",
+      "HECS debt"
+    ],
+    [
+      "advisor",
+      "adviser"
+    ],
+    [
+      "favorite",
+      "favourite"
+    ]
+  ],
+  "cx": {
+    "patrick-P6": 0.47
+  },
+  "music": {
+    "file": "spots/brightday-every-stage/audio/music-bed.m4a",
+    "under_db": -20,
+    "lift_db": -3
+  },
+  "segments": [
+    {
+      "kind": "clip",
+      "src": "patrick-P6",
+      "parts": [
+        [
+          0.66,
+          7.04,
+          "wide"
+        ],
+        [
+          13.34,
+          16.82,
+          "punch"
+        ],
+        [
+          17.38,
+          22.0,
+          "wide"
+        ],
+        [
+          26.04,
+          31.52,
+          "punch"
+        ],
+        [
+          32.52,
+          35.3,
+          "wide"
+        ]
+      ]
+    },
+    {
+      "kind": "endcard",
+      "dur": 2.4
+    }
+  ]
+}

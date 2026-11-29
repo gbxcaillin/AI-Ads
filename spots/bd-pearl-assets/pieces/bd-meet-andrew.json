@@ -1,0 +1,93 @@
+{
+  "name": "bd-meet-andrew",
+  "brand": "brightday",
+  "aspects": [
+    "9x16",
+    "4x5",
+    "16x9"
+  ],
+  "eyebrow": "Brightday \u00b7 Our people",
+  "headline": "Meet *Andrew*",
+  "title": "Meet *Andrew*",
+  "super": {
+    "name": "Andrew Ludekens",
+    "role": "Owner, Brightday",
+    "at": 0.4,
+    "dur": 3.4
+  },
+  "captions": true,
+  "fix": [
+    [
+      "Bright Day",
+      "Brightday"
+    ],
+    [
+      "hex debt",
+      "HECS debt"
+    ],
+    [
+      "advisor",
+      "adviser"
+    ],
+    [
+      "favorite",
+      "favourite"
+    ],
+    [
+      "Yelabic Road",
+      "Yellow Brick Road"
+    ]
+  ],
+  "cx": {
+    "andrew-path": 0.5,
+    "andrew-bdtoday": 0.5
+  },
+  "music": {
+    "file": "spots/brightday-every-stage/audio/music-bed.m4a",
+    "under_db": -20,
+    "lift_db": -3
+  },
+  "segments": [
+    {
+      "kind": "clip",
+      "src": "andrew-path",
+      "parts": [
+        [
+          0.0,
+          5.45,
+          "wide"
+        ],
+        [
+          9.68,
+          21.8,
+          "punch"
+        ],
+        [
+          22.5,
+          26.95,
+          "wide"
+        ]
+      ]
+    },
+    {
+      "kind": "clip",
+      "src": "andrew-bdtoday",
+      "parts": [
+        [
+          0.0,
+          8.3,
+          "punch"
+        ],
+        [
+          17.2,
+          19.75,
+          "wide"
+        ]
+      ]
+    },
+    {
+      "kind": "endcard",
+      "dur": 2.4
+    }
+  ]
+}

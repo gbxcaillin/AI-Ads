@@ -1,0 +1,70 @@
+{
+  "name": "pearl-string-of-pearls",
+  "brand": "pearl",
+  "aspects": [
+    "16x9",
+    "9x16",
+    "4x5"
+  ],
+  "eyebrow": "The philosophy",
+  "headline": "How should you think about *investing*?",
+  "super": {
+    "name": "Andrew Ludekens",
+    "role": "Founder, Pearl",
+    "at": 2.0,
+    "dur": 3.4
+  },
+  "captions": true,
+  "fix": [
+    [
+      "advisors",
+      "advisers"
+    ],
+    [
+      "advisor",
+      "adviser"
+    ],
+    [
+      "recognized",
+      "recognised"
+    ],
+    [
+      "MDA",
+      "MDA"
+    ]
+  ],
+  "segments": [
+    {
+      "kind": "qcard",
+      "dur": 1.6,
+      "eyebrow": "The philosophy",
+      "question": "How should you think about *investing*?"
+    },
+    {
+      "kind": "clip",
+      "src": "andrew-pearls",
+      "parts": [
+        [
+          0.0,
+          4.5,
+          "wide"
+        ],
+        [
+          4.9,
+          10.75,
+          "punch"
+        ],
+        [
+          11.74,
+          15.9,
+          "wide"
+        ]
+      ]
+    },
+    {
+      "kind": "endcard",
+      "dur": 2.4
+    }
+  ],
+  "title": "How should you think about *investing*?"
+}

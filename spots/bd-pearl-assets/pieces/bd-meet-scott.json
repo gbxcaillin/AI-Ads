@@ -1,0 +1,19 @@
+{
+  "name": "bd-meet-scott",
+  "brand": "brightday",
+  "aspects": ["9x16", "4x5", "16x9"],
+  "eyebrow": "Brightday · Our people",
+  "headline": "Meet *Scott*",
+  "captions": false,
+  "note": "Picture only: Scott's attempt-1 clips have no usable spoken line, so this is a slow push-in on a still frame with the approved copy. A proper 20 s answer from Scott would replace it. Scott's title to confirm (copy says he leads advice).",
+  "segments": [
+    {"kind": "still", "file": "spots/bd-pearl-assets/src/attempt1/scott-short2.mov", "frame": 97, "dur": 9.0, "cx": 0.52, "cy": 0.42, "zoom": [1.0, 1.14]},
+    {"kind": "endcard", "dur": 2.6}
+  ],
+  "overlays": [
+    {"kind": "super", "name": "Scott Brouwer", "role": "Leads advice, Brightday", "at": 0.5, "dur": 2.6},
+    {"kind": "statement", "eyebrow": "30+ years", "text": "Advising Australian *families*", "at": 3.3, "dur": 2.7},
+    {"kind": "statement", "text": "Accountable for the advice every one of us *gives*", "at": 6.2, "dur": 2.8}
+  ],
+  "music": {"file": "spots/brightday-every-stage/audio/music-bed.m4a", "under_db": -3, "lift_db": -3}
+}

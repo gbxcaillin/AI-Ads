@@ -1,0 +1,104 @@
+{
+  "spot": "bd-pearl-assets",
+  "client": "Brightday and Pearl (Andrew Ludekens)",
+  "brief": "Marketing assets for Brightday and Pearl from the recorded interviews in the Pearl Interview Drive folder and its neighbours, plus OpenArt tools where they add an edge. User, 2026-11-29: 'Do them all please'.",
+  "status": "round 1 built 2026-11-29: 17 video pieces in up to three formats, 7 quote statics in three formats, a 5-slide carousel, 2 audiograms, a Pearl logo sting, 2 hero loops. OpenArt tests quoted, not run.",
+  "holds": {
+    "patrick": "Every piece with Patrick is prefixed HOLD-. Release only once he is a qualified Financial Adviser (under a month from 2026-11-29). His title is set once in pieces/*.json as 'Financial Adviser, Brightday'.",
+    "pearl-no-conflicts": "Compliance check before release: committee members declare no conflicts and hold no direct holdings in recommended investments."
+  },
+  "to_confirm": [
+    "Andrew's title on Brightday pieces (set to 'Owner, Brightday' from his own words about buying Brightday)",
+    "Scott's title (set to 'Leads advice, Brightday' from the approved copy)",
+    "Brightday general advice line and licensee name: 'General advice only, not personal financial advice. Brightday Advisers AFSL 484139.'",
+    "Patrick's surname is spelled Gray throughout"
+  ],
+  "sources": {
+    "andrew_pearl_switched_edit": {
+      "drive_id": "1yZgHVlulT88qSVTklsz-E6dQYJJQnAH8",
+      "bytes": 3943237940,
+      "duration_s": 2095.24
+    },
+    "patrick_switched_edit": {
+      "drive_id": "1bKIqOL1Hla2DsoG56Fqjb6cEI2lV4u38",
+      "bytes": 1740256080,
+      "duration_s": 861.2
+    },
+    "bts_stills_and_clips": {
+      "pearl": "1KFCOm94p8mMq5lJa2TZSSNqm-G-64Kwk",
+      "patrick": "1HQKPPGA_BHfPpnJLCQIg_wBypOautmnM",
+      "ad_reads": "1BmhPemMi2RVfc51ax52pDWqBlnSlEULW"
+    },
+    "how": "tools/drive_window.py pulls exact windows out of the multi-GB files through signed-in byte ranges (Composio proxy); small files through GOOGLEDRIVE_DOWNLOAD_FILE. Local copies live in src/ (gitignored). words/ holds faster-whisper word timings per window.",
+    "not_used": "Ad-read clips C9883 to C9889 (scripted Family Wealth Assessment reads, presenter not confirmed) and attempt-1 shorts (super-led hook lines). Scott appears only as a still."
+  },
+  "tools": {
+    "build.py": "spec-driven cutter: pieces/<name>.json to out/<name>/<name>-<aspect>.mp4 at 16:9, 4:5 and 9:16. Cuts snap to the quietest 5 ms step between words and trim dead air; wide and punch-in framings alternate so no jump cut shows; boxed karaoke captions from words/; supers, titles and statements from design.mjs; ducked music bed (stretched, never looped, when shorter than the cut); gain to -14 LUFS then a true-peak limiter at -1.5 dBTP; check prints running time, loudness, peak, pix_fmt, silences and writes a frame strip.",
+    "design.mjs": "every designed frame (9:16 canvas with headline, super, title, statement, end card, question card, quote static, text) for both brands, from HTML in the brand fonts.",
+    "statics.py": "quote statics (1:1, 4:5, 9:16) and the 4:5 people carousel.",
+    "audiogram.py": "waveform, round portrait and word captions, 1:1 and 9:16.",
+    "pearl_sting.py": "code-built Pearl logo sting from the measured ring geometry; ends on the supplied logo.",
+    "hero.py": "seamless silent hero loops."
+  },
+  "brand": {
+    "brightday": {
+      "ground": "#13355A",
+      "deep": "#0B2340",
+      "accent": "#F5157A",
+      "fonts": "Ubuntu, Work Sans",
+      "bed": "spots/brightday-every-stage/audio/music-bed.m4a (OpenArt AAB6yOHTyATGlpxPDdZs, reused, no new credits)"
+    },
+    "pearl": {
+      "ground": "#281347",
+      "deep": "#170A2B",
+      "accent": "#D2B8AE",
+      "fonts": "Jost",
+      "music": "none, as in the approved founder interview"
+    }
+  },
+  "pieces": {
+    "brightday": [
+      "bd-seven-decisions-30 (26.4 s)",
+      "bd-seven-decisions-18 (17.9 s)",
+      "bd-meet-andrew",
+      "bd-meet-scott",
+      "HOLD bd-meet-patrick",
+      "HOLD bd-patrick-dont-know",
+      "HOLD bd-patrick-two-groups",
+      "HOLD bd-patrick-team",
+      "HOLD bd-patrick-teacher",
+      "HOLD bd-patrick-offset",
+      "HOLD bd-bts-teaser"
+    ],
+    "pearl": [
+      "pearl-string-of-pearls",
+      "pearl-whole-family",
+      "pearl-true-to-label",
+      "pearl-no-conflicts (compliance check)",
+      "pearl-principles",
+      "pearl-for-advisers (LinkedIn)"
+    ],
+    "other": [
+      "statics: 7 quotes x 3 formats, HOLD-bd-carousel-people 1 to 5",
+      "audiograms: bd-audiogram-seven-decisions, pearl-audiogram-string-of-pearls",
+      "pearl-sting 16:9, 9:16, 1:1",
+      "hero loops: bd-hero-loop, pearl-hero-loop"
+    ]
+  },
+  "openart_tests_quoted": {
+    "quoted_on": "2026-11-29, balance 95,748 credits; test clip uploaded: andrew-logo-line-1080p.mp4 (6.5 s), upload aVPjGWSYs1LCkheXQTJD",
+    "resize-video 9:16 1080p": 560,
+    "relight-video 1080, one output (max 8 s per run)": 450,
+    "replace-background 1080, one output (max 8 s per run)": 450,
+    "dub-video, one language, lip sync": 350,
+    "image edits (cut-outs, background extension, upscale)": "12 to 42 per image (Seedream 5.5 edit 17, Nano Banana Pro 40, GPT Image 2 42, Kling Image 4 34)"
+  },
+  "lessons": [
+    "Word end times from faster-whisper run long into the pause; cut points come from the audio envelope between words, not the word timings.",
+    "Pink caption highlight vanishes on the magenta set; boxed captions on brand navy fixed it.",
+    "Social formats open on the answer, not a silent question card; the question becomes the headline.",
+    "A 30 s bed under a 36 s cut ran out before the end card; beds now stretch up to 20 percent with atempo.",
+    "loudnorm in linear mode fell back to dynamic on cuts with a quiet music tail (LRA about 20) and landed near -15 LUFS; plain gain plus a limiter lands within 0.3 LU.",
+    "No AI B-roll inside the interviews (user, Pearl v2). The logo animation as a cutaway is brand-made, not generated."
+  ]
+}

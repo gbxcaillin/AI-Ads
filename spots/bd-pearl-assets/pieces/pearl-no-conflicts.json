@@ -1,0 +1,66 @@
+{
+  "name": "pearl-no-conflicts",
+  "brand": "pearl",
+  "aspects": [
+    "16x9",
+    "9x16",
+    "4x5"
+  ],
+  "eyebrow": "Integrity",
+  "headline": "How do you handle *conflicts*?",
+  "super": {
+    "name": "Andrew Ludekens",
+    "role": "Founder, Pearl",
+    "at": 2.0,
+    "dur": 3.4
+  },
+  "captions": true,
+  "fix": [
+    [
+      "advisors",
+      "advisers"
+    ],
+    [
+      "advisor",
+      "adviser"
+    ],
+    [
+      "recognized",
+      "recognised"
+    ],
+    [
+      "MDA",
+      "MDA"
+    ]
+  ],
+  "segments": [
+    {
+      "kind": "qcard",
+      "dur": 1.6,
+      "eyebrow": "Integrity",
+      "question": "How do you handle *conflicts*?"
+    },
+    {
+      "kind": "clip",
+      "src": "andrew-noconflict",
+      "parts": [
+        [
+          0.0,
+          8.0,
+          "wide"
+        ],
+        [
+          8.3,
+          16.85,
+          "punch"
+        ]
+      ]
+    },
+    {
+      "kind": "endcard",
+      "dur": 2.4
+    }
+  ],
+  "compliance_note": "Check with Pearl's compliance before release: the answer states committee members declare no conflicts and hold no direct holdings in recommended investments.",
+  "title": "How do you handle *conflicts*?"
+}

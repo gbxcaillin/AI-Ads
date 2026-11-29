@@ -1,0 +1,89 @@
+{
+  "name": "bd-meet-patrick",
+  "brand": "brightday",
+  "hold": "Release only once Patrick is a qualified Financial Adviser",
+  "aspects": [
+    "9x16",
+    "4x5",
+    "16x9"
+  ],
+  "eyebrow": "Brightday \u00b7 Our people",
+  "headline": "Meet *Patrick*",
+  "title": "Meet *Patrick*",
+  "super": {
+    "name": "Patrick Gray",
+    "role": "Financial Adviser, Brightday",
+    "at": 0.4,
+    "dur": 3.4
+  },
+  "captions": true,
+  "fix": [
+    [
+      "Bright Day",
+      "Brightday"
+    ],
+    [
+      "advisor",
+      "adviser"
+    ],
+    [
+      "favorite",
+      "favourite"
+    ]
+  ],
+  "cx": {
+    "patrick-P1": 0.47,
+    "patrick-P4": 0.47,
+    "bts-C9891": 0.56
+  },
+  "music": {
+    "file": "spots/brightday-every-stage/audio/music-bed.m4a",
+    "under_db": -20,
+    "lift_db": -3
+  },
+  "segments": [
+    {
+      "kind": "clip",
+      "src": "patrick-P1",
+      "parts": [
+        [
+          0.0,
+          7.6,
+          "wide"
+        ],
+        [
+          8.15,
+          15.06,
+          "punch"
+        ]
+      ]
+    },
+    {
+      "kind": "clip",
+      "src": "patrick-P4",
+      "parts": [
+        [
+          11.8,
+          17.95,
+          "wide"
+        ]
+      ]
+    },
+    {
+      "kind": "clip",
+      "src": "bts-C9891",
+      "parts": [
+        [
+          1.44,
+          10.4,
+          "wide"
+        ]
+      ]
+    },
+    {
+      "kind": "endcard",
+      "dur": 2.4
+    }
+  ],
+  "note": "Last answer is from the side camera clip C9891 (Patrick BTS folder)."
+}

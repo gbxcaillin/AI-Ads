@@ -1,0 +1,118 @@
+{
+  "name": "bd-bts-teaser",
+  "brand": "brightday",
+  "hold": "Release only once Patrick is a qualified Financial Adviser (Patrick is in it)",
+  "aspects": [
+    "9x16",
+    "4x5",
+    "16x9"
+  ],
+  "eyebrow": "Brightday \u00b7 Behind the scenes",
+  "headline": "Something *new* is coming",
+  "captions": false,
+  "music": {
+    "file": "spots/brightday-every-stage/audio/music-bed.m4a",
+    "under_db": -3,
+    "lift_db": -3,
+    "fade_out": 1.2
+  },
+  "segments": [
+    {
+      "kind": "still",
+      "file": "spots/bd-pearl-assets/src/bts/pearl/DSC05356.JPG",
+      "dur": 1.6,
+      "cx": 0.52,
+      "cy": 0.45,
+      "zoom": [
+        1.0,
+        1.06
+      ]
+    },
+    {
+      "kind": "still",
+      "file": "spots/bd-pearl-assets/src/bts/pearl/DSC05362.JPG",
+      "dur": 1.4,
+      "cx": 0.52,
+      "cy": 0.38,
+      "zoom": [
+        1.05,
+        1.12
+      ]
+    },
+    {
+      "kind": "still",
+      "file": "spots/bd-pearl-assets/src/bts/patrick/DSC05462.JPG",
+      "dur": 1.6,
+      "cx": 0.5,
+      "cy": 0.45,
+      "zoom": [
+        1.0,
+        1.06
+      ]
+    },
+    {
+      "kind": "still",
+      "file": "spots/bd-pearl-assets/src/bts/patrick/DSC05457.JPG",
+      "dur": 1.4,
+      "cx": 0.5,
+      "cy": 0.35,
+      "zoom": [
+        1.05,
+        1.12
+      ]
+    },
+    {
+      "kind": "still",
+      "file": "spots/bd-pearl-assets/src/bts/pearl/DSC05349.JPG",
+      "dur": 1.4,
+      "cx": 0.5,
+      "cy": 0.45,
+      "zoom": [
+        1.0,
+        1.06
+      ]
+    },
+    {
+      "kind": "still",
+      "file": "spots/bd-pearl-assets/src/bts/patrick/DSC05459.JPG",
+      "dur": 1.4,
+      "cx": 0.5,
+      "cy": 0.35,
+      "zoom": [
+        1.06,
+        1.14
+      ]
+    },
+    {
+      "kind": "still",
+      "file": "spots/bd-pearl-assets/src/bts/pearl/DSC05364.JPG",
+      "dur": 1.8,
+      "cx": 0.52,
+      "cy": 0.38,
+      "zoom": [
+        1.04,
+        1.12
+      ]
+    },
+    {
+      "kind": "endcard",
+      "dur": 2.6,
+      "line": "New conversations. *Coming soon.*"
+    }
+  ],
+  "overlays": [
+    {
+      "kind": "statement",
+      "eyebrow": "On set",
+      "text": "Real people. Real *conversations*.",
+      "at": 0.4,
+      "dur": 4.2
+    },
+    {
+      "kind": "statement",
+      "text": "About the money decisions that *matter*.",
+      "at": 5.0,
+      "dur": 5.0
+    }
+  ]
+}

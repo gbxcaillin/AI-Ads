@@ -1,0 +1,68 @@
+{
+  "name": "bd-seven-decisions-18",
+  "brand": "brightday",
+  "aspects": [
+    "16x9",
+    "4x5",
+    "9x16"
+  ],
+  "eyebrow": "Brightday",
+  "headline": "Why our logo has *seven* steps",
+  "title": "Why our logo has *seven* steps",
+  "super": {
+    "name": "Andrew Ludekens",
+    "role": "Owner, Brightday",
+    "at": 0.4,
+    "dur": 3.4
+  },
+  "captions": true,
+  "fix": [
+    [
+      "Bright Day",
+      "Brightday"
+    ]
+  ],
+  "segments": [
+    {
+      "kind": "clip",
+      "src": "andrew-sevensteps",
+      "parts": [
+        [
+          25.64,
+          32.06,
+          "wide"
+        ],
+        {
+          "t": [
+            33.7,
+            38.24
+          ],
+          "pic": {
+            "file": "spots/brightday-logo-steps/out/brightday-steps-code-v1.mp4",
+            "from": 1.0
+          }
+        },
+        [
+          41.3,
+          43.1,
+          "punch"
+        ]
+      ]
+    },
+    {
+      "kind": "video",
+      "file": "spots/brightday-logo-steps/out/brightday-steps-code-v1.mp4",
+      "from": 5.6,
+      "dur": 3.9
+    },
+    {
+      "kind": "endcard",
+      "dur": 2.2
+    }
+  ],
+  "music": {
+    "file": "spots/brightday-every-stage/audio/music-bed.m4a",
+    "under_db": -17,
+    "lift_db": -3
+  }
+}

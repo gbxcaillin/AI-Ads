@@ -18,3 +18,5 @@ __pycache__/
 .DS_Store
 spots/*/audio/*.mp4
 spots/pearl-interview/src/
+spots/bd-pearl-assets/src/
+spots/bd-pearl-assets/sparse/

@@ -1,0 +1,70 @@
+{
+  "name": "pearl-true-to-label",
+  "brand": "pearl",
+  "aspects": [
+    "16x9",
+    "9x16",
+    "4x5"
+  ],
+  "eyebrow": "The name",
+  "headline": "What does the name *stand for*?",
+  "super": {
+    "name": "Andrew Ludekens",
+    "role": "Founder, Pearl",
+    "at": 2.0,
+    "dur": 3.4
+  },
+  "captions": true,
+  "fix": [
+    [
+      "advisors",
+      "advisers"
+    ],
+    [
+      "advisor",
+      "adviser"
+    ],
+    [
+      "recognized",
+      "recognised"
+    ],
+    [
+      "MDA",
+      "MDA"
+    ]
+  ],
+  "segments": [
+    {
+      "kind": "qcard",
+      "dur": 1.6,
+      "eyebrow": "The name",
+      "question": "What does the name *stand for*?"
+    },
+    {
+      "kind": "clip",
+      "src": "andrew-name",
+      "parts": [
+        [
+          19.9,
+          24.55,
+          "wide"
+        ],
+        [
+          29.9,
+          39.95,
+          "punch"
+        ],
+        [
+          44.25,
+          50.8,
+          "wide"
+        ]
+      ]
+    },
+    {
+      "kind": "endcard",
+      "dur": 2.4
+    }
+  ],
+  "title": "What does the name *stand for*?"
+}
