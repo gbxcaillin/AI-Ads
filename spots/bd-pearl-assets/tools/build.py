@@ -346,10 +346,17 @@ def build(spec, aspect, tmp):
     js = json.loads(m[m.rindex('{'):m.rindex('}') + 1])
     od = f'{A}/out/{name}'; os.makedirs(od, exist_ok=True)
     out = f'{od}/{"HOLD-" if spec.get("hold") else ""}{name}-{aspect}.mp4'
-    gain = -14.0 - float(js['input_i'])     # plain gain to -14 LUFS, then a true-peak-aware limiter at -1.5 dBTP
-    ln = f'volume={gain:.2f}dB,aresample=192000,alimiter=limit={10 ** (-1.7 / 20):.4f}:attack=1:release=50:level=false,aresample={SR}'
-    run([FF, '-y', '-i', mixed, '-af', f'{ln},aresample={SR}', '-c:v', 'libx264', '-preset', 'slow', '-crf', '19', '-maxrate', '14M', '-bufsize', '28M',
-         '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '256k', '-movflags', '+faststart', out])
+    gain = -14.0 - float(js['input_i'])     # plain gain to -14 LUFS, then a limiter; re-encode lower if the true peak still misses
+    ceiling = -1.7
+    for attempt in range(3):
+        ln = f'volume={gain:.2f}dB,aresample=192000,alimiter=limit={10 ** (ceiling / 20):.4f}:attack=5:release=50:level=false,aresample={SR}'
+        run([FF, '-y', '-i', mixed, '-af', ln, '-c:v', 'libx264', '-preset', 'slow', '-crf', '19', '-maxrate', '14M', '-bufsize', '28M',
+             '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '256k', '-movflags', '+faststart', out])
+        m2 = run([FF, '-i', out, '-af', 'loudnorm=I=-14:TP=-1.5:print_format=json', '-f', 'null', '-'])
+        tp = float(json.loads(m2[m2.rindex('{'):m2.rindex('}') + 1])['input_tp'])
+        if tp <= -1.0: break
+        ceiling -= tp + 1.5
+        print(f'{os.path.basename(out)}: true peak {tp} dBTP, limiter down to {ceiling:.1f} dB and again')
     return out, t
 
 def check(out):
