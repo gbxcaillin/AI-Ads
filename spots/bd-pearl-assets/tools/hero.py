@@ -35,7 +35,7 @@ def bd(aspect):
     seg = hold + xf; total = seg * len(shots)
     yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
     u = (xx / W) if aspect == '16x9' else (yy / H)
-    fall = np.clip(1 - (u - .05) / .55, 0, 1) ** 1.6 * .78
+    fall = np.clip(1 - (u - .08) / .52, 0, 1) ** 1.3 * .86
     navy = np.array([0x5A, 0x35, 0x13], np.float32)
     p = writer(f'{OD}/bd-hero-loop-{aspect}.mp4', W, H)
     n = int(round(total * FPS))
@@ -43,8 +43,9 @@ def bd(aspect):
         t = k / FPS
         def shot(i, tt):                     # tt = time since this shot began (can exceed seg during its fade-out)
             f, cx, cy = shots[i % len(shots)]
-            z = 1.0 + .07 * (tt / (seg + xf))
-            return push(ims[i % len(shots)], W, H, cx, cy, z)
+            wide = aspect == '16x9'
+            z = (1.4 if wide else 1.0) + .07 * (tt / (seg + xf))
+            return push(ims[i % len(shots)], W, H, cx - (.15 if wide else 0), cy, z)   # 16:9: Andrew on the right third
         i = int(t // seg); tt = t - i * seg
         fr = shot(i, tt + xf)
         if tt < xf:                          # dissolve from the previous shot (shot -1 wraps to the last: seamless)
@@ -85,6 +86,8 @@ def pearl(aspect):
     p.stdin.close(); p.wait()
 
 if __name__ == '__main__':
+    import sys
     for a in ('16x9', '9x16'):
-        bd(a); pearl(a)
+        if 'pearl' not in sys.argv[1:]: bd(a)
+        if 'bd' not in sys.argv[1:]: pearl(a)
         print('hero loops', a)
