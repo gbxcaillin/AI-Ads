@@ -174,7 +174,7 @@ def still(seg, aspect, out, bgpng, venc, aenc):
     """a slow push-in on one frame: {kind: still, file (image, or video with at=seconds), dur, cx, cy, zoom: [z0, z1]}"""
     import cv2
     f = seg['file']
-    if f.endswith(('.png', '.jpg', '.jpeg')): im = cv2.imread(f)
+    if f.lower().endswith(('.png', '.jpg', '.jpeg')): im = cv2.imread(f)   # imread applies the EXIF rotation
     else:
         c = cv2.VideoCapture(f); c.set(cv2.CAP_PROP_POS_FRAMES, seg.get('frame', 0)); im = c.read()[1]
     sh, sw = im.shape[:2]
