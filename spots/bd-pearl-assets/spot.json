@@ -11,7 +11,8 @@
     "Andrew's title on Brightday pieces (set to 'Owner, Brightday' from his own words about buying Brightday)",
     "Scott's title (set to 'Leads advice, Brightday' from the approved copy)",
     "Brightday general advice line and licensee name: 'General advice only, not personal financial advice. Brightday Advisers AFSL 484139.'",
-    "Patrick's surname is spelled Gray throughout"
+    "Patrick's surname is spelled Gray throughout",
+    "Pearl end-card line 'Empowering prosperity through innovative wealth solutions.' is from Pearl's site; 'prosperity' could read as an outcome promise, worth a compliance look"
   ],
   "sources": {
     "andrew_pearl_switched_edit": {
@@ -99,6 +100,7 @@
     "Social formats open on the answer, not a silent question card; the question becomes the headline.",
     "A 30 s bed under a 36 s cut ran out before the end card; beds now stretch up to 20 percent with atempo.",
     "loudnorm in linear mode fell back to dynamic on cuts with a quiet music tail (LRA about 20) and landed near -15 LUFS; plain gain plus a limiter lands within 0.3 LU.",
-    "No AI B-roll inside the interviews (user, Pearl v2). The logo animation as a cutaway is brand-made, not generated."
+    "No AI B-roll inside the interviews (user, Pearl v2). The logo animation as a cutaway is brand-made, not generated.",
+    "No comparative claims on screen (user, 2026-11-29): 'Better Super. Better Investing. Better Advice.' removed from every Brightday end card, replaced by 'Every stage. Every decision.'; the carousel's Patrick quote with 'a better education' swapped for 'I really do enjoy leading with education.' Under the ASIC Act (s12DA, s12DB) and RG 234 a superiority claim needs evidence to back it."
   ]
 }

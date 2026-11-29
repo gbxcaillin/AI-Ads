@@ -47,7 +47,7 @@ car = [
     dict(kind='qcard', eyebrow='Our people', question='The people behind *Brightday*'),
     dict(kind='quote', quote='When we designed the Brightday logo, we deliberately put seven *stepping stones* in there.', img=tight(f'{BTS}/pearl/DSC05362.JPG', .26, .74, 0, .85), focus='50% 30%', **ANDREW_BD),
     dict(kind='quote', noquote=True, quote='More than 30 years advising Australian *families*.', img=None, focus='52% 35%', name='Scott Brouwer', role='Leads advice, Brightday'),
-    dict(kind='quote', quote="We want every client to feel like they've left with at minimum a better *education* and some support.", img=f'{BTS}/patrick/DSC05457.JPG', focus='50% 30%', **PATRICK),
+    dict(kind='quote', quote='I really do enjoy leading with *education*.', img=f'{BTS}/patrick/DSC05457.JPG', focus='50% 30%', **PATRICK),
     dict(kind='endcard', line='Every stage. Every *decision*.'),
 ]
 c = cv2.VideoCapture(f'{A}/src/attempt1/scott-short2.mov'); c.set(cv2.CAP_PROP_POS_FRAMES, 97); im = c.read()[1]

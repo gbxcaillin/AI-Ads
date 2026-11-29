@@ -21,7 +21,7 @@ const BRAND = {
     ground: '#13355A', deep: '#0B2340', accent: '#F5157A', ink: '#FFFFFF', soft: 'rgba(255,255,255,.72)',
     head: 'Ubuntu', body: 'Work Sans', headW: 700,
     logo: b64('spots/brightday-every-stage/brand/brightday-logo-white-on-transparent.webp', 'image/webp'),
-    url: 'brightday.com.au', line: 'Better Super. Better Investing. Better Advice.',
+    url: 'brightday.com.au', line: 'Every stage. Every *decision*.',   // no comparative claims ('Better ...' removed 2026-11-29)
     ga: 'General advice only, not personal financial advice. Brightday Advisers AFSL 484139.',
     fonts: [['Ubuntu', 400, 'Ubuntu-400.ttf'], ['Ubuntu', 500, 'Ubuntu-500.ttf'], ['Ubuntu', 700, 'Ubuntu-700.ttf'],
             ['Work Sans', 400, 'WorkSans-400.ttf'], ['Work Sans', 500, 'WorkSans-500.ttf'], ['Work Sans', 600, 'WorkSans-600.ttf']],
